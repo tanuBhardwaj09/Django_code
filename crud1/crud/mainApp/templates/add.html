@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>CRUD | ADD Record</title>
+<style>
+
+    body {
+     font-family: 'Segoe UI', sans-serif;
+     background: linear-gradient(to right, #608bc3, #0d4371);
+     margin: 0;
+     padding: 0;
+    }
+
+    h1 {
+            text-align: center;
+            color:wheat;
+            border: 5px;
+            background-color: #323c86;
+            border-radius: 2px;
+    }
+
+   .main {
+     width: 100vw;
+     height: 100vh;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+   }
+
+    .center {
+        width: 40vw;
+        background-color: #5265bc;
+        padding: 25px 30px;
+        border-radius: 12px;
+        box-shadow: 0 6px 16px rgba(188, 72, 72, 0.1);
+    }
+
+    label {
+        display: block;
+        margin-bottom: 5px;
+        font-weight: 600;
+        color:rgb(183, 158, 111);
+    }
+
+    input {
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 15px;
+        border: 3px solid #1116ad;
+        border-radius: 6px;
+        transition: 0.3s;
+        font-size: 15px;
+    }
+
+    input:focus {
+        border-color: #ac5121;
+        outline: none;
+        box-shadow: 0 0 5px rgba(52, 152, 219, 0.3);
+    }
+
+    .button {
+        background-color: #1d5e74;
+        color:white;
+        padding: 10px;
+        border: none;
+        border-radius: 6px;
+        width: 100%;
+        font-size: 15px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s ease;
+    }
+
+    .button:hover {
+        background-color: #1f3e68;
+    }
+
+    a{
+        display: inline-block;
+        background-color: #155ba5;
+        color: white;
+        padding: 10px 20px;
+        text-decoration: none;
+        border-radius: 5px;
+        margin-bottom: 20px;
+        font-weight: bold;
+    }
+    a:hover {
+        background-color: #4c5ab0;
+        transform: scale(1.05);
+    }   
+
+</style>
+    </head>
+    <body>
+        <h1>Add Record</h1>
+        <a href="/">Home</a>
+        <div class="main">
+            <div class="center">
+                <form action method="post">
+                    {% csrf_token %}
+                    <label>Name</label>
+                    <input type="text" name="name" placeholder="enter employee name" />
+                    <label>Email</label>
+                    <input type="email" name="email"placeholder="enter employee email" />
+                    <label>Salary</label>
+                    <input type="number" name="salary"placeholder="enter employee salary" />
+                    <label>city</label>
+                    <input type="text" name="city" placeholder="enter employee city name" />
+                    <label>state</label>
+                    <input type="text" name="state"placeholder="enter employee state name" />
+                    <button class="button">submit</button>
+                </form>
+            </div>
+        </div>
+
+    </body>
+</html>
